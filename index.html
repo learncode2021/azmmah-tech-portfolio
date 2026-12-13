@@ -1,0 +1,222 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Azmmah Tech | AI Video Studio</title>
+<meta name="description" content="معرض أعمال Azmmah Tech لإنتاج الفيديوهات الإعلانية والموشن جرافيك بالذكاء الاصطناعي.">
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+  font-family:Tahoma,Arial,sans-serif;
+  background:#080d18;color:#fff;line-height:1.8
+}
+header{
+  padding:22px 8%;display:flex;justify-content:space-between;
+  align-items:center;border-bottom:1px solid #1b2c47;
+  position:sticky;top:0;background:#080d18ee;z-index:10
+}
+.logo{font-size:23px;font-weight:bold;color:#40a9ff}
+nav a{color:#ddd;text-decoration:none;margin:0 10px;font-size:14px}
+.hero{text-align:center;padding:90px 20px 70px;
+background:radial-gradient(ellipse at top,#153b69,#080d18 70%)}
+.hero h1{font-size:clamp(30px,5vw,52px);margin-bottom:15px}
+.hero h1 span{color:#40a9ff}
+.hero p{color:#b7c8dc;max-width:650px;margin:auto}
+.btn{
+ display:inline-block;margin-top:25px;padding:12px 25px;
+ border-radius:8px;background:#1689e8;color:white;
+ text-decoration:none;font-weight:bold
+}
+section{padding:65px 8%}
+.heading{text-align:center;margin-bottom:35px}
+.heading h2{font-size:30px;color:#40a9ff}
+.heading p{color:#9eafc5}
+.filters{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin-bottom:30px}
+.filters button{
+ padding:9px 18px;background:#142238;color:#fff;
+ border:1px solid #284568;border-radius:20px;cursor:pointer
+}
+.filters button.active{background:#1689e8}
+.gallery{
+ display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+ gap:22px
+}
+.card{
+ background:#111c2e;border:1px solid #203957;
+ border-radius:13px;overflow:hidden;transition:.3s
+}
+.card:hover{transform:translateY(-5px);border-color:#40a9ff}
+.video{
+ width:100%;aspect-ratio:16/9;background:#02060c;
+ display:block;border:0
+}
+.card-content{padding:18px}
+.card h3{margin-bottom:5px}
+.card p{color:#aabbd0;font-size:14px}
+.tag{color:#48b2ff;font-size:12px}
+.services{
+ display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px
+}
+.service{
+ background:#111c2e;border:1px solid #203957;
+ border-radius:12px;padding:25px;text-align:center
+}
+.service h3{color:#40a9ff;margin-bottom:10px}
+.service p{color:#afbed1;font-size:14px}
+.contact{text-align:center;background:#101c30}
+.contact p{color:#b7c8dc}
+footer{text-align:center;padding:25px;color:#8ca1bb;border-top:1px solid #203957}
+@media(max-width:650px){
+ header{flex-direction:column;gap:12px}
+ nav a{margin:0 5px;font-size:12px}
+ section{padding:45px 5%}
+ .hero{padding:65px 18px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">AZMMAH TECH</div>
+  <nav>
+    <a href="#home">الرئيسية</a>
+    <a href="#works">أعمالنا</a>
+    <a href="#services">خدماتنا</a>
+    <a href="#contact">تواصل معنا</a>
+  </nav>
+</header>
+
+<div class="hero" id="home">
+  <h1>نحوّل أفكارك إلى <span>فيديوهات إبداعية</span></h1>
+  <p>
+    استوديو Azmmah Tech متخصص في إنتاج الفيديوهات
+    الإعلانية والموشن جرافيك باستخدام الذكاء الاصطناعي.
+    اجعل علامتك التجارية أكثر جاذبية وتأثيراً.
+  </p>
+  <a class="btn" href="#works">شاهد أعمالنا</a>
+</div>
+
+<section id="works">
+  <div class="heading">
+    <h2>معرض أعمالنا</h2>
+    <p>اكتشف نماذج من إنتاجنا الإبداعي</p>
+  </div>
+
+  <div class="filters">
+    <button class="active" onclick="filterWorks('all',this)">الكل</button>
+    <button onclick="filterWorks('ads',this)">إعلانات تجارية</button>
+    <button onclick="filterWorks('food',this)">مطاعم</button>
+    <button onclick="filterWorks('tech',this)">تقنية</button>
+    <button onclick="filterWorks('education',this)">تعليمية</button>
+  </div>
+
+  <div class="gallery">
+
+    <article class="card" data-category="food">
+      <iframe class="video"
+        src="https://www.youtube.com/embed/https://youtube.com/shorts/awj-mKqec6E?si=AtrOZYhglmqrOgKv"
+        title="إعلان مطعم" allowfullscreen></iframe>
+      <div class="card-content">
+        <span class="tag">إعلان مطعم</span>
+        <h3>إعلان تجاري للمطاعم</h3>
+        <p>فيديو ترويجي للأطعمة والمشروبات.</p>
+      </div>
+    </article>
+
+    <article class="card" data-category="tech">
+      <iframe class="video"
+        src="https://www.youtube.com/embed/k4h0OsdeKgo1Hn4p"
+        title="إعلان تقني" allowfullscreen></iframe>
+      <div class="card-content">
+        <span class="tag">إعلان تقني</span>
+        <h3>إعلان محل هواتف</h3>
+        <p>عرض المنتجات والخدمات التقنية.</p>
+      </div>
+    </article>
+
+    <article class="card" data-category="ads">
+      <iframe class="video"
+        src="https://www.youtube.com/embed/upjR744AThbcgocX"
+        title="إعلان شركة" allowfullscreen></iframe>
+      <div class="card-content">
+        <span class="tag">إعلان تجاري</span>
+        <h3>إعلان شركة ومؤسسة</h3>
+        <p>فيديو تعريفي بالخدمات والأنشطة.</p>
+      </div>
+    </article>
+
+    <article class="card" data-category="education">
+      <iframe class="video"
+        src="https://www.youtube.com/embed/Z9dg-lusgJ7CGgqe"
+        title="فيديو تعليمي" allowfullscreen></iframe>
+      <div class="card-content">
+        <span class="tag">تعليم</span>
+        <h3>فيديو تعليمي</h3>
+        <p>شرح تقني باستخدام الموشن جرافيك.</p>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<section id="services">
+  <div class="heading">
+    <h2>خدماتنا</h2>
+    <p>حلول إبداعية تناسب نشاطك التجاري</p>
+  </div>
+
+  <div class="services">
+    <div class="service">
+      <h3>🎬 إعلانات تجارية</h3>
+      <p>إعلانات المطاعم والمتاجر والشركات.</p>
+    </div>
+    <div class="service">
+      <h3>✨ موشن جرافيك</h3>
+      <p>تصميم وتحريك المشاهد ثنائية وثلاثية الأبعاد.</p>
+    </div>
+    <div class="service">
+      <h3>🤖 الذكاء الاصطناعي</h3>
+      <p>إنتاج مشاهد وشخصيات إعلانية مبتكرة.</p>
+    </div>
+    <div class="service">
+      <h3>📚 فيديوهات تعليمية</h3>
+      <p>شرح التطبيقات والبرامج والمحتوى التقني.</p>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="heading">
+    <h2>هل تريد إعلاناً احترافياً؟</h2>
+    <p>تواصل معنا وابدأ بتحويل فكرتك إلى فيديو مميز.</p>
+    <a class="btn"
+      href="https://wa.me/249XXXXXXXXX"
+      target="_blank">اطلب خدمتك عبر WhatsApp</a>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Azmmah Tech - جميع الحقوق محفوظة</p>
+  <p>AI Motion Graphics & Video Production</p>
+</footer>
+
+<script>
+function filterWorks(category,button){
+  document.querySelectorAll('.filters button')
+    .forEach(b=>b.classList.remove('active'));
+  button.classList.add('active');
+
+  document.querySelectorAll('.card').forEach(card=>{
+    card.style.display =
+      category==='all' || card.dataset.category===category
+      ? 'block' : 'none';
+  });
+}
+</script>
+
+</body>
+</html>
